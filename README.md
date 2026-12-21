@@ -3,9 +3,17 @@
   <img src="assets/banner-light.svg" alt="Amay Chivate. Information security, GRC and ISO/IEC 27001." width="100%">
 </picture>
 
-I'm an **Information Systems & Security Analyst** at Dehu Engineering in Pune. I assess risks, write ISO 27001 documentation and help close the gaps we find. I passed TÜV NORD's CQI/IRCA-certified **ISO/IEC 27001:2022 Lead Auditor course** in 2026 ([certificate](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf)).
+I'm an **Information Systems & Security Analyst** at Dehu Engineering in Pune. I assess risks, write ISO 27001 documentation and help close the gaps we find. I passed TÜV NORD's CQI/IRCA-certified **ISO/IEC 27001:2022 Lead Auditor course** in 2026.
 
 **Looking for GRC, risk analyst and SOC analyst roles** · **[LinkedIn](https://www.linkedin.com/in/amay-chivate-557566201/)**
+
+## Certificate
+
+<a href="https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf"><img src="assets/iso27001-lead-auditor-certificate.png" alt="TÜV NORD Certificate of Achievement: Amay Chivate passed the ISO/IEC 27001:2022 Lead Auditor training course, August 2026" width="300"></a>
+
+**ISO/IEC 27001:2022 Lead Auditor training course** · TÜV NORD CERT · August 2026
+
+CQI/IRCA-certified course, passed all assessments. Meets the training requirements for IRCA ISMS auditor certification. [View the full certificate](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf)
 
 ## Featured: ISO 27001 case study
 
