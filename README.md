@@ -3,54 +3,29 @@
   <img src="assets/banner-light.svg" alt="Amay Chivate. Information security, GRC and ISO/IEC 27001." width="100%">
 </picture>
 
-I'm an **Information Systems & Security Analyst** at Dehu Engineering in Pune. I assess risks, write ISO 27001 documentation and help close the gaps we find. I passed TÜV NORD's CQI/IRCA-certified **ISO/IEC 27001:2022 Lead Auditor course** in 2026.
+Information security analyst based in Pune, India, with hands-on experience in risk assessment, ISO 27001 documentation, vulnerability assessment and access control.
 
-**Looking for GRC, risk analyst and SOC analyst roles** · **[LinkedIn](https://www.linkedin.com/in/amay-chivate-557566201/)**
+- **Current role:** Information Systems & Security Analyst, Dehu Engineering
+- **Training:** [ISO/IEC 27001:2022 Lead Auditor course, TÜV NORD (CQI/IRCA certified)](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf)
+- **Seeking:** GRC, risk analyst and SOC analyst roles
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/amay-chivate-557566201/)
 
-## Certificate
+## Featured project
 
-<a href="https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf"><img src="assets/iso27001-lead-auditor-certificate.png" alt="TÜV NORD Certificate of Achievement: Amay Chivate passed the ISO/IEC 27001:2022 Lead Auditor training course, August 2026" width="300"></a>
+### [ISO/IEC 27001:2022 implementation case study](https://github.com/rttr-7/iso27001-grc-portfolio)
 
-**ISO/IEC 27001:2022 Lead Auditor training course** · TÜV NORD CERT · August 2026
+A complete information security management system for a simulated payments company, from initial scope to certification.
 
-CQI/IRCA-certified course, passed all assessments. Meets the training requirements for IRCA ISMS auditor certification. [View the full certificate](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf)
+- [Risk register and treatment plan](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/06-risk-register-and-treatment-plan.md)
+- [Statement of Applicability covering all 93 controls](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/07-statement-of-applicability.md)
+- [Internal audit report](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/08-internal-audit-checklist.md)
 
-## Featured: ISO 27001 case study
+**[View the interactive dashboard](https://rttr-7.github.io/iso27001-grc-portfolio/)**
 
-**[Open the interactive dashboard](https://rttr-7.github.io/iso27001-grc-portfolio/)** · [View the repository](https://github.com/rttr-7/iso27001-grc-portfolio)
+## Tech stack
 
-A complete set of ISO/IEC 27001:2022 documents for a simulated payments company with 210 staff, from first scope to certification.
-
-| Work | What it shows |
+| Area | Tools and skills |
 | --- | --- |
-| [Risk register and treatment plan](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/06-risk-register-and-treatment-plan.md) | 12 significant risks scored, treated and re-scored; those above appetite cut from 6 to 0 |
-| [Statement of Applicability](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/07-statement-of-applicability.md) | A justified decision on all 93 Annex A controls |
-| [Internal audit report](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/08-internal-audit-checklist.md) | Clauses 4–10 and 26 controls audited; 3 minor nonconformities found |
-| [Management review](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/09-management-review-report.md) | Results, decisions and next steps for leadership |
-
-## Experience
-
-**Dehu Engineering** · Information Systems & Security Analyst · Jun 2025 – present
-- Run periodic vulnerability assessments and coordinate patching ahead of ISO 27001 reviews
-- Write risk assessment reports, map controls to vulnerabilities and present findings to management
-- Led an initiative to remove unnecessary access privileges while keeping engineering teams productive
-
-**Forbes Marshall** · Data Analyst Intern · Jul 2024 – Jan 2025
-- Helped build Python data pipelines that improved forecasting accuracy by 25%
-- Automated data checks and loading into BigQuery, and built Looker Studio dashboards
-
-## Skills
-
-- **GRC:** ISO/IEC 27001, risk assessment, control mapping, internal audit, access reviews
-- **Security:** vulnerability assessment, patch coordination
-- **Data:** Python, MySQL, MongoDB, BigQuery, Power BI, Looker Studio, Excel
-
-## Research and other projects
-
-- **[Brain tumor detection](https://github.com/rttr-7/Brain-Tumor-Detection-Using-Convolutional-Neural-Network)** ([demo](https://huggingface.co/spaces/rttr1/brain_tumor_cnn)): a neural network that classifies MRI scans, [published by Springer](https://link.springer.com/chapter/10.1007/978-981-97-0180-3_35)
-- **AI-driven energy management for electric vehicles:** co-authored paper, [published by Springer](https://link.springer.com/chapter/10.1007/978-981-96-6034-6_12)
-- **[BhashaBlend](https://github.com/rttr-7/Bhashablend):** led the team building a prototype that dubs English videos into Marathi
-
-## Education
-
-B.Tech in Electronics and Telecommunication, Vishwakarma Institute of Technology, Pune (2025)
+| **Governance and risk** | <img src="https://img.shields.io/badge/ISO%2FIEC%2027001-2f5d50?style=flat-square" alt="ISO/IEC 27001"> <img src="https://img.shields.io/badge/Risk%20assessment-2f5d50?style=flat-square" alt="Risk assessment"> <img src="https://img.shields.io/badge/Control%20mapping-2f5d50?style=flat-square" alt="Control mapping"> <img src="https://img.shields.io/badge/Internal%20audit-2f5d50?style=flat-square" alt="Internal audit"> <img src="https://img.shields.io/badge/Access%20reviews-2f5d50?style=flat-square" alt="Access reviews"> |
+| **Security** | <img src="https://img.shields.io/badge/Vulnerability%20assessment-2f5d50?style=flat-square" alt="Vulnerability assessment"> <img src="https://img.shields.io/badge/Patch%20coordination-2f5d50?style=flat-square" alt="Patch coordination"> |
+| **Data and reporting** | <img src="https://img.shields.io/badge/Python-2f5d50?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/MySQL-2f5d50?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-2f5d50?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/BigQuery-2f5d50?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power%20BI-2f5d50?style=flat-square" alt="Power BI"> <img src="https://img.shields.io/badge/Looker%20Studio-2f5d50?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio"> <img src="https://img.shields.io/badge/Excel-2f5d50?style=flat-square" alt="Excel"> |
