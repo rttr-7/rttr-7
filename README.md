@@ -49,9 +49,21 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 ---
 
-## Tools
+## Standards and tools
 
-<img src="https://img.shields.io/badge/Python-2f5d50?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/MySQL-2f5d50?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-2f5d50?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/BigQuery-2f5d50?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power%20BI-2f5d50?style=flat-square" alt="Power BI"> <img src="https://img.shields.io/badge/Looker%20Studio-2f5d50?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio"> <img src="https://img.shields.io/badge/Excel-2f5d50?style=flat-square" alt="Excel">
+**Standards I work with**
+
+<img src="https://img.shields.io/badge/ISO%2FIEC%2027001%3A2022-2f5d50?style=for-the-badge" alt="ISO/IEC 27001:2022"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027002-2f5d50?style=for-the-badge" alt="ISO/IEC 27002"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027005-2f5d50?style=for-the-badge" alt="ISO/IEC 27005"> <img src="https://img.shields.io/badge/ISO%2019011-2f5d50?style=for-the-badge" alt="ISO 19011"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027007-2f5d50?style=for-the-badge" alt="ISO/IEC 27007">
+
+| Tool | How I use it |
+| --- | --- |
+| <img src="https://img.shields.io/badge/Excel-2f5d50?style=for-the-badge" alt="Excel"> | Risk registers, Statement of Applicability, audit checklists |
+| <img src="https://img.shields.io/badge/Power%20BI-2f5d50?style=for-the-badge" alt="Power BI"> | Risk heat maps and dashboards for management |
+| <img src="https://img.shields.io/badge/Looker%20Studio-2f5d50?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio"> | Compliance and KPI reporting |
+| <img src="https://img.shields.io/badge/Python-2f5d50?style=for-the-badge&logo=python&logoColor=white" alt="Python"> | Building the ISMS dashboard from risk and control data |
+| <img src="https://img.shields.io/badge/SQL-2f5d50?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"> | Querying data for audit samples and access reviews |
+| <img src="https://img.shields.io/badge/BigQuery-2f5d50?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"> | Analysing large data sets for risk reporting |
+| <img src="https://img.shields.io/badge/Git-2f5d50?style=for-the-badge&logo=git&logoColor=white" alt="Git"> | Version control for policies and ISMS documents |
 
 ---
 
