@@ -51,19 +51,17 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 ## Standards and tools
 
-**Standards I work with**
+**Standards:** ISO/IEC 27001:2022 · ISO/IEC 27002 · ISO/IEC 27005 · ISO 19011 · ISO/IEC 27007
 
-<img src="https://img.shields.io/badge/ISO%2FIEC%2027001%3A2022-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw4IDN2NmMwIDUtMy41IDktOCAxMS00LjUtMi04LTYtOC0xMVY1eiIvPjxwYXRoIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIvPjwvc3ZnPg%3D%3D&logoColor=white&logoSize=auto" alt="ISO/IEC 27001:2022" height="40"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027002-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw4IDN2NmMwIDUtMy41IDktOCAxMS00LjUtMi04LTYtOC0xMVY1eiIvPjxwYXRoIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIvPjwvc3ZnPg%3D%3D&logoColor=white&logoSize=auto" alt="ISO/IEC 27002" height="40"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027005-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw4IDN2NmMwIDUtMy41IDktOCAxMS00LjUtMi04LTYtOC0xMVY1eiIvPjxwYXRoIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIvPjwvc3ZnPg%3D%3D&logoColor=white&logoSize=auto" alt="ISO/IEC 27005" height="40"> <img src="https://img.shields.io/badge/ISO%2019011-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw4IDN2NmMwIDUtMy41IDktOCAxMS00LjUtMi04LTYtOC0xMVY1eiIvPjxwYXRoIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIvPjwvc3ZnPg%3D%3D&logoColor=white&logoSize=auto" alt="ISO 19011" height="40"> <img src="https://img.shields.io/badge/ISO%2FIEC%2027007-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw4IDN2NmMwIDUtMy41IDktOCAxMS00LjUtMi04LTYtOC0xMVY1eiIvPjxwYXRoIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIvPjwvc3ZnPg%3D%3D&logoColor=white&logoSize=auto" alt="ISO/IEC 27007" height="40">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" alt="Tools: Excel, Power BI, Looker Studio, Python, SQL, BigQuery, Git" width="100%">
+</picture>
 
-| Tool | How I use it |
-| --- | --- |
-| <img src="https://img.shields.io/badge/Excel-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgOWgxOE0zIDE1aDE4TTkgM3YxOE0xNSAzdjE4Ii8%2BPC9zdmc%2B&logoColor=white&logoSize=auto" alt="Excel" height="40"> | Risk registers, Statement of Applicability, audit checklists |
-| <img src="https://img.shields.io/badge/Power%20BI-1e3a5f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjEyIiB3aWR0aD0iNCIgaGVpZ2h0PSI5IiByeD0iMSIvPjxyZWN0IHg9IjEwIiB5PSI3IiB3aWR0aD0iNCIgaGVpZ2h0PSIxNCIgcng9IjEiLz48cmVjdCB4PSIxNyIgeT0iMyIgd2lkdGg9IjQiIGhlaWdodD0iMTgiIHJ4PSIxIi8%2BPC9zdmc%2B&logoColor=white&logoSize=auto" alt="Power BI" height="40"> | Risk heat maps and dashboards for management |
-| <img src="https://img.shields.io/badge/Looker%20Studio-1e3a5f?style=for-the-badge&logo=looker&logoColor=white&logoSize=auto" alt="Looker Studio" height="40"> | Compliance and KPI reporting |
-| <img src="https://img.shields.io/badge/Python-1e3a5f?style=for-the-badge&logo=python&logoColor=white&logoSize=auto" alt="Python" height="40"> | Building the ISMS dashboard from risk and control data |
-| <img src="https://img.shields.io/badge/SQL-1e3a5f?style=for-the-badge&logo=mysql&logoColor=white&logoSize=auto" alt="SQL" height="40"> | Querying data for audit samples and access reviews |
-| <img src="https://img.shields.io/badge/BigQuery-1e3a5f?style=for-the-badge&logo=googlebigquery&logoColor=white&logoSize=auto" alt="BigQuery" height="40"> | Analysing large data sets for risk reporting |
-| <img src="https://img.shields.io/badge/Git-1e3a5f?style=for-the-badge&logo=git&logoColor=white&logoSize=auto" alt="Git" height="40"> | Version control for policies and ISMS documents |
+- **Excel:** risk registers, the Statement of Applicability and audit checklists
+- **Power BI and Looker Studio:** risk heat maps and compliance reports for management
+- **Python, SQL and BigQuery:** analysing data for audit samples, access reviews and risk reporting
+- **Git:** version control for policies and ISMS documents
 
 ---
 
