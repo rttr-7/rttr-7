@@ -5,7 +5,7 @@
 
 I work in information security governance, risk and compliance (GRC). My work covers risk assessment, ISO/IEC 27001 documentation, internal audit, vulnerability assessment and access control.
 
-I completed the ISO/IEC 27001:2022 Lead Auditor course with TÜV NORD (CQI/IRCA certified). [View the certificate](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf).
+I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRCA certified)**. [View the certificate](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf).
 
 ---
 
