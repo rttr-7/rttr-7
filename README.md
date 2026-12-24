@@ -7,7 +7,7 @@ Information security analyst based in Pune, India, with hands-on experience in r
 
 - **Target roles:** GRC Analyst, Risk Analyst, SOC Analyst
 - **Current role:** Information Systems & Security Analyst, Dehu Engineering
-- **Training:** [ISO/IEC 27001:2022 Lead Auditor course, TÜV NORD (CQI/IRCA certified)](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/docs/amay-chivate-iso27001-lead-auditor-certificate.pdf)
+- **Training:** [ISO/IEC 27001:2022 Lead Auditor course, TÜV NORD (CQI/IRCA certified)](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf)
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/amay-chivate-557566201/)
 
 ## Core expertise
