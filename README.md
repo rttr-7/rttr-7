@@ -3,34 +3,62 @@
   <img src="assets/banner-light.svg" alt="Amay Chivate. Information security, GRC and ISO/IEC 27001." width="100%">
 </picture>
 
-Information security analyst based in Pune, India, with hands-on experience in risk assessment, ISO 27001 documentation, vulnerability assessment and access control.
+I work in information security governance, risk and compliance (GRC). My work covers risk assessment, ISO/IEC 27001 documentation, internal audit, vulnerability assessment and access control. I am based in Pune, India.
 
-- **Target roles:** GRC Analyst, Risk Analyst, SOC Analyst
-- **Current role:** Information Systems & Security Analyst, Dehu Engineering
-- **Training:** [ISO/IEC 27001:2022 Lead Auditor course, TÜV NORD (CQI/IRCA certified)](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf)
-- **Contact:** [LinkedIn](https://www.linkedin.com/in/amay-chivate-557566201/)
+I completed the ISO/IEC 27001:2022 Lead Auditor course with TÜV NORD (CQI/IRCA certified). [View the certificate](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf).
 
-## Core expertise
+---
 
-- **Governance and compliance:** ISO/IEC 27001 documentation and control mapping
-- **Risk management:** risk assessment, treatment planning and reporting to management
-- **Security operations:** vulnerability assessment, patch coordination and access reviews
+## How I approach risk
 
-## Featured project
+- **A risk needs an owner and a date.** A risk register entry without a named owner and a review date is a note, not a control.
+- **Score it before and after treatment.** Showing the residual score is the only way to show that a control changed anything.
+- **Every control decision needs a reason.** Each Annex A control is included or excluded for a stated risk, legal or contractual reason, and the evidence is kept.
+- **Audit findings need a root cause.** A nonconformity is closed when the cause is fixed, not when the symptom goes away.
+- **Report in business terms.** Management decides on cost, impact and deadlines, so the report gives those first.
+
+---
+
+## What I work on
+
+- **Risk management (ISO/IEC 27005).** Risk identification, 5x5 likelihood and impact scoring, risk appetite, treatment plans and residual-risk sign-off.
+- **ISMS documentation (ISO/IEC 27001:2022).** Scope, context and interested parties, policies, and the Statement of Applicability.
+- **Control selection (Annex A and ISO/IEC 27002).** Mapping controls to risks and to legal and contractual requirements.
+- **Internal audit (ISO 19011 and ISO/IEC 27007).** Audit plans, sampling, clause checklists, nonconformity grading and corrective actions.
+- **Regulatory and contractual mapping.** CCPA/CPRA, GLBA, and security requirements passed down by bank customers.
+- **Security operations.** Vulnerability assessment, patch coordination and user access reviews.
+
+---
+
+## Featured work
 
 ### [ISO/IEC 27001:2022 implementation case study](https://github.com/rttr-7/iso27001-grc-portfolio)
 
-A complete information security management system for a simulated payments company, from initial scope to certification.
+A full information security management system (ISMS) for Halcyon Ledger, a fictional payments software company with 210 staff. The case study follows the company from no ISMS to certification in 11 months.
 
-| Document | Description |
+| Document | What it shows |
 | --- | --- |
-| [Risk register and treatment plan](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/06-risk-register-and-treatment-plan.md) | 12 significant risks scored, treated and reassessed |
-| [Statement of Applicability](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/07-statement-of-applicability.md) | Decision and justification for all 93 Annex A controls |
+| [Risk register and treatment plan](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/06-risk-register-and-treatment-plan.md) | 12 significant risks scored, treated and scored again |
+| [Statement of Applicability](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/07-statement-of-applicability.md) | A decision and reason for each of the 93 Annex A controls |
 | [Internal audit report](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/08-internal-audit-checklist.md) | Findings, root causes and corrective actions |
-| [Management review report](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/09-management-review-report.md) | Results and decisions for senior management |
+| [Management review report](https://github.com/rttr-7/iso27001-grc-portfolio/blob/HEAD/01-iso27001-isms-implementation/09-management-review-report.md) | Results, decisions and budget requests for senior management |
 
-**[View the interactive dashboard](https://rttr-7.github.io/iso27001-grc-portfolio/)**
+**Results:** all 12 significant risks brought within risk appetite. 91 of 93 controls applied, with 2 exclusions justified and evidenced. The internal audit found 0 major and 3 minor nonconformities, and all 3 were closed with root cause analysis.
+
+**[Open the interactive dashboard](https://rttr-7.github.io/iso27001-grc-portfolio/)** to see the risk heat map before and after treatment, the control set and the audit results.
+
+---
 
 ## Tools
 
 <img src="https://img.shields.io/badge/Python-2f5d50?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/MySQL-2f5d50?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-2f5d50?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/BigQuery-2f5d50?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power%20BI-2f5d50?style=flat-square" alt="Power BI"> <img src="https://img.shields.io/badge/Looker%20Studio-2f5d50?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio"> <img src="https://img.shields.io/badge/Excel-2f5d50?style=flat-square" alt="Excel">
+
+---
+
+## Contact
+
+- LinkedIn: [Amay Chivate](https://www.linkedin.com/in/amay-chivate-557566201/)
+
+---
+
+<sub>Halcyon Ledger is a fictional company and all of its data is simulated. Nothing in these repositories comes from an employer or a client.</sub>
