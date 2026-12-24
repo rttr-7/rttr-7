@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Amay Chivate. Information security, GRC and ISO/IEC 27001." width="100%">
 </picture>
 
-I work in information security governance, risk and compliance (GRC). My work covers risk assessment, ISO/IEC 27001 documentation, internal audit, vulnerability assessment and access control. I am based in Pune, India.
+I work in information security governance, risk and compliance (GRC). My work covers risk assessment, ISO/IEC 27001 documentation, internal audit, vulnerability assessment and access control.
 
 I completed the ISO/IEC 27001:2022 Lead Auditor course with TÜV NORD (CQI/IRCA certified). [View the certificate](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf).
 
