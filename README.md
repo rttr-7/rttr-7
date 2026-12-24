@@ -53,10 +53,9 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 **Standards:** ISO/IEC 27001:2022 · ISO/IEC 27002 · ISO/IEC 27005 · ISO 19011 · ISO/IEC 27007
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" alt="Tools: Excel, Power BI, Looker Studio, Python, SQL, BigQuery, Git" width="100%">
-</picture>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/googlebigquery" alt="BigQuery" title="BigQuery" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/looker" alt="Looker Studio" title="Looker Studio" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" height="44">
+</p>
 
 - **Excel:** risk registers, the Statement of Applicability and audit checklists
 - **Power BI and Looker Studio:** risk heat maps and compliance reports for management
