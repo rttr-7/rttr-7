@@ -61,9 +61,23 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 **Standards:** ISO/IEC 27001:2022 · ISO/IEC 27002 · ISO/IEC 27005 · ISO 19011 · ISO/IEC 27007
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/googlebigquery" alt="BigQuery" title="BigQuery" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/looker" alt="Looker Studio" title="Looker Studio" height="44">&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" height="44">
-</p>
+### Languages and databases
+
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery">
+
+### Analytics and reporting
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel">
+<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio">
+
+### Version control
+
+<img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+
+### How I use them
 
 - **Excel:** risk registers, the Statement of Applicability and audit checklists
 - **Power BI and Looker Studio:** risk heat maps and compliance reports for management
@@ -72,9 +86,10 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 ---
 
-## Contact
+## Connect with me
 
-- LinkedIn: [Amay Chivate](https://www.linkedin.com/in/amay-chivate-557566201/)
+<a href="https://rttr-7.github.io/iso27001-grc-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/amay-chivate-557566201/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
 
 ---
 
