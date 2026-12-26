@@ -79,13 +79,6 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
   <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-### How I use them
-
-- **Excel:** risk registers, the Statement of Applicability and audit checklists
-- **Power BI and Looker Studio:** risk heat maps and compliance reports for management
-- **Python, SQL and BigQuery:** analysing data for audit samples, access reviews and risk reporting
-- **Git:** version control for policies and ISMS documents
-
 ---
 
 ## Connect with me
