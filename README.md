@@ -49,6 +49,14 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 ---
 
+## Open source
+
+**[Clevis](https://github.com/nazarli-shabnam/clevis)**: a GitHub security and analytics dashboard that maps its checks to ISO/IEC 27001 Annex A, SOC 2 and CIS Controls.
+
+- Fixed the bulk remediation previews, which promised changes to archived (read-only) repositories that would then fail. They now report those repositories correctly. Merged in [#2423](https://github.com/nazarli-shabnam/clevis/pull/2423).
+
+---
+
 ## Standards and tools
 
 **Standards:** ISO/IEC 27001:2022 · ISO/IEC 27002 · ISO/IEC 27005 · ISO 19011 · ISO/IEC 27007
