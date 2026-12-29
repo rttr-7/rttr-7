@@ -30,7 +30,9 @@ I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRC
 
 ---
 
-## Open source
+## Featured work
+
+### Open source
 
 **[Prowler](https://github.com/prowler-cloud/prowler)**: an open-source security platform that checks cloud and SaaS environments against compliance frameworks.
 
@@ -40,10 +42,6 @@ I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRC
 
 - Added SHA-256 hashes to the audit evidence export, so auditors can detect files changed after export. The manifest's hash is recorded in the audit log, outside the bundle. Merged in [#2457](https://github.com/nazarli-shabnam/clevis/pull/2457).
 - Fixed the bulk remediation previews, which promised changes to archived (read-only) repositories that would then fail. They now report those repositories correctly. Merged in [#2423](https://github.com/nazarli-shabnam/clevis/pull/2423).
-
----
-
-## Featured work
 
 ### [ISO/IEC 27001:2022 implementation case study](https://github.com/rttr-7/iso27001-grc-portfolio)
 
