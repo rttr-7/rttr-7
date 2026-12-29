@@ -51,6 +51,10 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 
 ## Open source
 
+**[Prowler](https://github.com/prowler-cloud/prowler)**: an open-source security platform that checks cloud and SaaS environments against compliance frameworks.
+
+- Fixed compliance reports that left out failing repositories. GitHub workflow scan failures were filed under check IDs that no framework maps, so CIS Controls 8.1 requirement 16.12 showed only the repositories that passed. Failing repositories now appear too. Merged in [#14132](https://github.com/prowler-cloud/prowler/pull/14132).
+
 **[Clevis](https://github.com/nazarli-shabnam/clevis)**: a GitHub security and analytics dashboard that maps its checks to ISO/IEC 27001 Annex A, SOC 2 and CIS Controls.
 
 - Added SHA-256 hashes to the audit evidence export, so auditors can detect files changed after export. The manifest's hash is recorded in the audit log, outside the bundle. Merged in [#2457](https://github.com/nazarli-shabnam/clevis/pull/2457).
