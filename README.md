@@ -30,6 +30,19 @@ I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRC
 
 ---
 
+## Open source
+
+**[Prowler](https://github.com/prowler-cloud/prowler)**: an open-source security platform that checks cloud and SaaS environments against compliance frameworks.
+
+- Fixed compliance reports that left out failing repositories. GitHub workflow scan failures were filed under check IDs that no framework maps, so CIS Controls 8.1 requirement 16.12 showed only the repositories that passed. Failing repositories now appear too. Merged in [#14132](https://github.com/prowler-cloud/prowler/pull/14132).
+
+**[Clevis](https://github.com/nazarli-shabnam/clevis)**: a GitHub security and analytics dashboard that maps its checks to ISO/IEC 27001 Annex A, SOC 2 and CIS Controls.
+
+- Added SHA-256 hashes to the audit evidence export, so auditors can detect files changed after export. The manifest's hash is recorded in the audit log, outside the bundle. Merged in [#2457](https://github.com/nazarli-shabnam/clevis/pull/2457).
+- Fixed the bulk remediation previews, which promised changes to archived (read-only) repositories that would then fail. They now report those repositories correctly. Merged in [#2423](https://github.com/nazarli-shabnam/clevis/pull/2423).
+
+---
+
 ## Featured work
 
 ### [ISO/IEC 27001:2022 implementation case study](https://github.com/rttr-7/iso27001-grc-portfolio)
@@ -46,19 +59,6 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 **Results:** all 12 significant risks brought within risk appetite. 91 of 93 controls applied, with 2 exclusions justified and evidenced. The internal audit found 0 major and 3 minor nonconformities, and all 3 were closed with root cause analysis.
 
 **[Open the interactive dashboard](https://rttr-7.github.io/iso27001-grc-portfolio/)** to see the risk heat map before and after treatment, the control set and the audit results.
-
----
-
-## Open source
-
-**[Prowler](https://github.com/prowler-cloud/prowler)**: an open-source security platform that checks cloud and SaaS environments against compliance frameworks.
-
-- Fixed compliance reports that left out failing repositories. GitHub workflow scan failures were filed under check IDs that no framework maps, so CIS Controls 8.1 requirement 16.12 showed only the repositories that passed. Failing repositories now appear too. Merged in [#14132](https://github.com/prowler-cloud/prowler/pull/14132).
-
-**[Clevis](https://github.com/nazarli-shabnam/clevis)**: a GitHub security and analytics dashboard that maps its checks to ISO/IEC 27001 Annex A, SOC 2 and CIS Controls.
-
-- Added SHA-256 hashes to the audit evidence export, so auditors can detect files changed after export. The manifest's hash is recorded in the audit log, outside the bundle. Merged in [#2457](https://github.com/nazarli-shabnam/clevis/pull/2457).
-- Fixed the bulk remediation previews, which promised changes to archived (read-only) repositories that would then fail. They now report those repositories correctly. Merged in [#2423](https://github.com/nazarli-shabnam/clevis/pull/2423).
 
 ---
 
