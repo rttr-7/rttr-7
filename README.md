@@ -7,6 +7,8 @@ I work in information security governance, risk and compliance (GRC). My work co
 
 I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRCA certified)**. [View the certificate](https://rttr-7.github.io/iso27001-grc-portfolio/amay-chivate-iso27001-lead-auditor-certificate.pdf).
 
+**[Visit my portfolio: rttr-7.github.io](https://rttr-7.github.io)** for case studies of my open source, ISO/IEC 27001 and NIST CSF 2.0 work.
+
 ---
 
 ## How I approach risk
@@ -90,7 +92,7 @@ A full information security management system (ISMS) for Halcyon Ledger, a ficti
 ## Connect with me
 
 <p>
-  <a href="https://rttr-7.github.io/iso27001-grc-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/amay-chivate-557566201/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://rttr-7.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/amay-chivate-557566201/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 ---
