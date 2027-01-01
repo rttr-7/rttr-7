@@ -40,6 +40,7 @@ I completed the ISO/IEC 27001:2022 Lead Auditor course with **TÜV NORD (CQI/IRC
 
 **[Clevis](https://github.com/nazarli-shabnam/clevis)**: a GitHub security and analytics dashboard that maps its checks to ISO/IEC 27001 Annex A, SOC 2 and CIS Controls.
 
+- Added the list of who has access to Clevis to the audit evidence export, to support user access reviews. Merged in [#2506](https://github.com/nazarli-shabnam/clevis/pull/2506).
 - Added an open-alert snapshot to the audit evidence export. For each repository it shows the open critical and high alerts, the age of the oldest one and how many are past their remediation deadline (SLA). Merged in [#2507](https://github.com/nazarli-shabnam/clevis/pull/2507).
 - Recorded the scoring policy in the same export, so auditors can see which repositories are excluded, whether hygiene checks count and what the target score is. Merged in [#2505](https://github.com/nazarli-shabnam/clevis/pull/2505).
 - Added SHA-256 hashes to the audit evidence export, so auditors can detect files changed after export. The manifest's hash is recorded in the audit log, outside the bundle. Merged in [#2457](https://github.com/nazarli-shabnam/clevis/pull/2457).
